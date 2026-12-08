@@ -434,11 +434,14 @@
   {
    "name": "Logan",
    "archetype": null,
-   "portrait": null,
+   "portrait": "assets/heroes/logan.webp",
    "archIcon": null,
    "faction": "Lentus Rebellion",
    "arrives": null,
-   "facts": []
+   "facts": [
+    "Fights with a big shield and blocks damage with it",
+    "A repeated shield smash inflicts Knockdown"
+   ]
   }
  ],
  "ROLE_ICONS": {

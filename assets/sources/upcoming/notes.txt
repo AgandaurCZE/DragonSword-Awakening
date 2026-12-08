@@ -10,6 +10,7 @@ UPCOMING HEROES (from Othello's Hero Quest)
 - Veronica: Lentus Rebellion. Brown-skinned human woman, lighter than Castella. Carries syringes that look like her weapon, also in her roadmap portrait. Briefly playable in Othello's Hero Quest (screenshot veronica-othello-quest.webp): could move, but not open the character screen or use attacks or skills. Skill icon looks physical, or a buff/effect on herself; the Ultimate icon is Amplitude-coloured (Amplitude inflicts Stun). First guess from looks was Venom; the icons point to Amplitude.
   Official trailer (24 Nov 2026, screenshot veronica-trailer.webp): Lentus Rebellion; fights with fists and kicks, one attack uses a gun; arrives in the December Free Hero Update. Portrait assets/heroes/veronica.webp cut from it. On the site since 24 Nov (UPCOMING_HEROES).
 - Logan: Lentus Rebellion (David, 15 Nov). Muscular human man with a big shield; appeared only in a cutscene at the end of the quest. Guess: Crushing, like Alex.
+  Official trailer (8 Dec 2026, screenshot logan-trailer.webp): Lentus Rebellion; blocks damage with his shield; a repeated shield smash inflicts Knockdown. Portrait assets/heroes/logan.webp cut from it. On the site since 8 Dec (UPCOMING_HEROES).
 - Viola: pink-haired girl from the teaser after the main story ends, chasing a new goat-looking monster. Name and playable status come from datamining (David's report, not seen in-game).
 
 STORY PREMISE SO FAR
