@@ -413,10 +413,14 @@
    "portrait": "assets/heroes/jerome.webp",
    "archIcon": "assets/archetypes/bloodburst.webp",
    "faction": "Lentus Rebellion",
-   "arrives": "December update",
+   "arrives": "1.2 update on 17 December (KST)",
    "facts": [
     "Fights with a sword",
-    "Has a parry, like Alex"
+    "Has a parry, like Alex",
+    "Skill inflicts Bleed",
+    "Ultimate inflicts Airborne",
+    "Special A is a grab that inflicts Bleed",
+    "Special B inflicts Knockdown"
    ]
   },
   {
@@ -425,10 +429,14 @@
    "portrait": "assets/heroes/veronica.webp",
    "archIcon": null,
    "faction": "Lentus Rebellion",
-   "arrives": "December Free Hero Update",
+   "arrives": "1.2 update on 17 December (KST)",
    "facts": [
     "Fights with fists and kicks",
-    "One of her attacks uses a gun"
+    "One of her attacks uses a gun",
+    "Skill can be charged",
+    "Ultimate (Smoke, a tornado) inflicts Stun and Airborne",
+    "With one of her Awakenings, Smoke takes on Poison, Burn, Bleed or Shock and inflicts it",
+    "Special A is a grab that inflicts Knockdown"
    ]
   },
   {
@@ -437,10 +445,13 @@
    "portrait": "assets/heroes/logan.webp",
    "archIcon": null,
    "faction": "Lentus Rebellion",
-   "arrives": null,
+   "arrives": "1.2 update on 17 December (KST)",
    "facts": [
+    "Break specialist that wears down Super Armor quickly",
     "Fights with a big shield and blocks damage with it",
-    "A repeated shield smash inflicts Knockdown"
+    "Ultimate can be charged and inflicts Knockdown",
+    "Special A is a grab that inflicts Knockdown",
+    "Special B is a shield jump smash that inflicts Knockdown"
    ]
   }
  ],

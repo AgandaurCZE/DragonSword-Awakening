@@ -1,5 +1,8 @@
 Older months: [October 2026](docs/library/CHANGELOG_2026-10.md). Newest first.
 
+## 10 Dec 2026 — 1.2 update heroes (Claude)
+- From David's report of the 1.2 showcase: Jerome, Veronica and Logan now say "Coming in the 1.2 update on 17 December (KST)" and list the skill effects clearly shown (unclear ones left out). Showcase notes in `assets/sources/upcoming/notes.txt`. Data only.
+
 ## 8 Dec 2026 — Logan on the Heroes page (Claude)
 - From the official trailer (David's screenshot): Logan gets a portrait card (`assets/heroes/logan.webp`, cut around his face since the art sits on the left) and shows as UPCOMING after Veronica. Hover card: Lentus Rebellion, big shield that blocks damage, a repeated shield smash inflicts Knockdown; archetype, role and release stay unrevealed. Data and image only.
 
